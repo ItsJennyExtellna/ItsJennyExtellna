@@ -18,6 +18,8 @@ I’m planning Blackpool vlogs and coastal walks for YouTube. In the meantime, I
 
 I built the site with HTML, CSS and JavaScript. My favourite detail is a small one. If you make the text bigger on one page, you don’t have to do it again on the next.
 
+**[Read the Blackpool on foot case study](https://github.com/ItsJennyExtellna/ItsJennyExtellna/tree/main/blackpool-on-foot)** · Desktop and mobile screenshots, chapter navigation and accessibility controls.
+
 ## What I build
 
 - **Windows apps** · Stock control, orders and point-of-sale tools in C# and .NET.
